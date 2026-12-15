@@ -1,1 +1,1 @@
-echo as20
+mina as20 script
