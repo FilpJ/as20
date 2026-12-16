@@ -18,7 +18,7 @@ import hashlib
 import os
 
 # Fasta konstanter för programmet (Går att ändra på efter behov)
-PWD_LGT = 11
+PWD_LGT = 10
 NO_PASS = 10
 
 
@@ -32,9 +32,9 @@ def generate_random_number_string():
         str: A random string containing only digits (0-9) with fixed length.
         
     Example:
-        '47382916507'  # Random 11-digit string
+        '4147382916'  # Random 10-digit string
     """
-    # Använder random.choice för att välja siffror (hyfasd randomisering)
+    # Använder random.choice för att välja siffror (hyfsad randomisering)
     # Skapar en någorlunda enhetlig fördelning över alla möjliga 10-siffriga kombinationer
     return ''.join(secrets.choice("0123456789") for X in range(PWD_LGT))
 
@@ -74,8 +74,8 @@ def main():
         hash_value = md5_hash(password)
         
         # Formatera och visa resultatet med sekventiell numrering
-        print(f"{i+1:2d}. Lösenord: {password}  →  MD5: {hash_value}")
-        #print(f"{i+1:2d}. MD5: {hash_value}")
+        # print(f"{i+1:2d}. Lösenord: {password}  →  MD5: {hash_value}")
+        print(hash_value)
 
 # Standard Python idiom för att kontrollera om skriptet körs direkt!
 if __name__ == "__main__":
