@@ -1,4 +1,4 @@
-# Epicfetch!
+# Linux Recon Script
 Coolt skript som visar systemets hårdvara i terminalen
 
 ### Användning
