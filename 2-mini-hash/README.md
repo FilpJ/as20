@@ -1,4 +1,4 @@
-# 2-mini-hash — MD5 Hash Cracker
+# MD5 Hash Cracker
 
 Genererar 10 slumpade MD5-hashar och knäcker dem med Hashcat.
 
