@@ -50,11 +50,3 @@ Detektion i Windows Defender:
 
 ![Defender-detektion](threats.png)
 
-## Säkerhet
-- EICAR är helt ofarlig men triggar larm. Kör inte i miljöer med central SOC/XDR-övervakning.
-- EICAR-strängen är delad i två delar i koden så att själva scriptet inte flaggas av AV/ClamAV.
-- Inga hemligheter eller API-nycklar finns i repot.
-
-## Bonus (ta bort det du inte gjort)
-- **Bonus 1:** `vt_lookup.py` slår upp en SHA-256 via VirusTotal API. Nyckeln läses från `VT_API_KEY`.
-- **Bonus 2:** `.github/workflows/malware-scan.yml` kör ClamAV vid push/PR. Ruleset på `main` kräver PR och godkänd statuscheck.
