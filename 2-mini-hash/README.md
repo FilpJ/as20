@@ -9,3 +9,6 @@ Genererar 10 slumpade MD5-hashar och knäcker dem med Hashcat.
 - `safe-hash.py` – genererar hashar → `my_passwords.txt`
 - `crack-hash.sh` – kör Hashcat med mask-attack
 - `my_passwords.txt` – mina 10 hashar
+
+
+![skärmdump](pwned.png)
