@@ -37,8 +37,9 @@ Exit-koder för `av-test.py`: `0` = AV reagerade, `1` = fel/fel OS, `2` = AV rea
 6. `get-telemetry.ps1` hämtar loggposterna som bevis.
 
 ## Resultat
-- **Hotnamn som loggades:** `Virus:DOS/EICAR_Test_File` *(verifiera mot threats.png)*
-- **Åtgärd:** `<Quarantine / Remove – fyll i från loggen>`
+- **Hotnamn som loggades:** `Virus:DOS/EICAR_Test_File` (EICAR-testsignaturen, kategori `Virus` med alertnivå `Severe` i Windows Security).
+- **Åtgärd som loggades:** **Quarantined** (karantän) – Windows Defender karantänsatte filen `av_test.txt`. I Windows Security visas **"Threat quarantined"** med status **"Quarantined"** (`threats.png`), och `av-test.py` bekräftade att filen inte längre kunde läsas (`[!!!] AV has removed or quarantined the file.` i `dump.png`).
+- **Loggkanal och Event ID:** Händelserna loggas i `Microsoft-Windows-Windows Defender/Operational` under Event ID `1116` (malware upptäckt) och `1117` (åtgärd vidtagen, t.ex. karantän), som hämtas med `get-telemetry.ps1`.
 - **SHA-256:** `275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f`
 
 ### Skärmdumpar
@@ -46,7 +47,6 @@ Körning av `av-test.py`:
 
 ![av-test.py körning](dump.png)
 
-Detektion i Windows Defender:
+Detektion i Windows Defender (Threat quarantined / Quarantined):
 
 ![Defender-detektion](threats.png)
-
